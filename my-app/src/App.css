@@ -1,0 +1,28 @@
+.vid {
+  width: 750px;
+  text-align: center;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1F1F1F;
+}
+
+h2,h3 {
+  color: #fff;
+}
+
+/* @media (max-width: 420px) {
+  .vid {
+    flex-basis: calc(50% - 20px);
+    width: 380px;
+    margin: auto;
+  }
+} */
+
+@media (max-width: 520px) {
+  .vid {
+    width: 620px;
+  }
+}
